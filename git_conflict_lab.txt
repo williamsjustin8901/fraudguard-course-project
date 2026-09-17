@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 FraudGuard project status: baseline model built, in review
+=======
+FraudGuard project status: Week 1 complete
+>>>>>>> update-status
