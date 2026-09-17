@@ -7,3 +7,4 @@ models/
 api/
 loadtest/
 .env
+.DS_Store
