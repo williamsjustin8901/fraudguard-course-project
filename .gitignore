@@ -12,3 +12,4 @@ mlruns/
 mlartifacts/
 .pytest_cache/
 loadtest/results*
+~$*
