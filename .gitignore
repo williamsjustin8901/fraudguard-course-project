@@ -4,7 +4,11 @@ __pycache__/
 .ipynb_checkpoints/
 data/
 models/
-api/
-loadtest/
 .env
 .DS_Store
+
+mlflow.db
+mlruns/
+mlartifacts/
+.pytest_cache/
+loadtest/results*
