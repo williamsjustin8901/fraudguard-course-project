@@ -1,0 +1,19 @@
+# Python build artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets and local environment -- must never end up inside the image
+.env
+.env.*
+
+# Version control and editor files
+.git
+.gitignore
+.vscode/
+.DS_Store
+
+# Files that aren't needed to run the API
+docker-compose.yml
+k8s-deployment.yaml
+*.md
